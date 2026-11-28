@@ -6,6 +6,8 @@ Deletions are permanent: the module deletes rows from the Magento sales and quot
 
 Product page: [kishansavaliya.com/magento-2-order-cleanup.html](https://kishansavaliya.com/magento-2-order-cleanup.html)
 
+Built by [Kishan Savaliya](https://kishansavaliya.com/about). Need it installed or customised, or need other Magento 2 work? [Hire me](https://kishansavaliya.com/hire-me).
+
 ## Features
 
 - A delete button on the admin order view page. Button text (default "Delete This Order") and background colour (default #DC2626) are configurable.
@@ -191,7 +193,7 @@ These steps do not drop the `panth_order_deletion_log` table and do not remove t
 ## Support
 
 - Product page: [kishansavaliya.com/magento-2-order-cleanup.html](https://kishansavaliya.com/magento-2-order-cleanup.html)
-- Contact form: [kishansavaliya.com/contact](https://kishansavaliya.com/contact)
+- Contact: [kishansavaliya.com/contact](https://kishansavaliya.com/contact)
 - Email: kishansavaliyakb@gmail.com
 - GitHub issues: [github.com/mage2sk/module-order-cleanup/issues](https://github.com/mage2sk/module-order-cleanup/issues)
 
