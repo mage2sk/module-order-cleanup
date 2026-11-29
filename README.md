@@ -197,6 +197,10 @@ These steps do not drop the `panth_order_deletion_log` table and do not remove t
 - Email: kishansavaliyakb@gmail.com
 - GitHub issues: [github.com/mage2sk/module-order-cleanup/issues](https://github.com/mage2sk/module-order-cleanup/issues)
 
+## Community
+
+Join [CTRL + ALT + AI](https://discord.gg/jkpZJfQGYP), a free Discord community to share prompts, compare AI tools, and learn from real experiments with agents and automation.
+
 ## License
 
 Free and open source under the MIT License. See [LICENSE.txt](LICENSE.txt).
